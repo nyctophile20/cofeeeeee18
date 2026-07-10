@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+nav{
+    display:flex;
+    justify-content: space-between;
+    background-color: saddlebrown;
+    align-items: center;
+    padding: 18px 8%;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    
+}
+
+a{
+    text-decoration: none; 
+}
+
+.CafeColor{
+    color:blanchedalmond;
+}
+
+header{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(coffee\ beans.jpg);
+    height: 90vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: grid;
+    justify-content:center;
+    align-items: center;
+}
+
+
+.header-content{
+    color: aliceblue;
+    display: grid;
+    gap: 20px;
+}
+
+.header-content button{
+    width: 50px ;
+    margin-left: 45%;
+    
+}
+
+
+.header-content p{
+    text-align: center;
+}
